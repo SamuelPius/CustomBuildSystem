@@ -1,5 +1,5 @@
-flags=-O2 -Wall -std=c2x
-ldflags=-lsu
+flags=-O2 -Wall -std=c2x -I..
+ldflags=-ldl
 
 .PHONY: all clean
 
