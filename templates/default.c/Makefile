@@ -1,12 +1,12 @@
 flags=-O2 -Wall -std=c2x
-ldflags=-lbu
+ldflags=-lsu
 
 .PHONY: all clean
 
 all: clean PROJECTNAME
 
 PROJECTNAME: PROJECTNAME.o
-	cc $(ldflags) $^ -o $@ $(ldflags)
+	cc $(flags) $^ -o $@ $(ldflags)
 
 PROJECTNAME.o: PROJECTNAME.c PROJECTNAME.h
 	cc $(flags) -c $<
